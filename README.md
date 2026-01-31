@@ -38,14 +38,14 @@ Org Root
 ## 🛠️ Tools & IaC
 
 - **AWS Control Tower** for landing zone baseline.  
-- **Customizations for AWS Control Tower (CfCT)** for SCPs, detective controls.[web:92]  
-- **Terraform** for account‑level extensions (e.g., enable GuardDuty, Security Hub).[web:79][web:82][web:91]  
+- **Customizations for AWS Control Tower (CfCT)** for SCPs, detective controls
+- **Terraform** for account‑level extensions (e.g., enable GuardDuty, Security Hub)
 - **Future**: CDK for networking, GitHub Actions for provisioning.
 
 ## 🚀 Quick Start
 
 1. **Prerequisites**: AWS account with Organizations, Control Tower enabled (home region `ca-central-1`).  
-2. Deploy Control Tower landing zone per [AWS docs](https://docs.aws.amazon.com/controltower/latest/userguide/landing-zone.html). [web:73]  
+2. Deploy Control Tower landing zone per [AWS docs](https://docs.aws.amazon.com/controltower/latest/userguide/landing-zone.html).
 3. Apply CfCT configs from `cfct/` to customize accounts/OUs.  
 4. Run Terraform examples from `terraform/` to bootstrap services.
 
